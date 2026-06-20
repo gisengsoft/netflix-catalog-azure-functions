@@ -1,6 +1,6 @@
 # Gerenciador de Catálogos da Netflix — Azure Functions + Cosmos DB
 
-Projeto do desafio da **DIO** — *"Criando um Gerenciador de Catálogos da Netflix com Azure Functions e Banco de Dados"* — da trilha **Microsoft Certification Challenge #2 (AZ-204)**.
+Projeto do desafio da **DIO** — *"Criando um Gerenciador de Catálogos da Netflix com Azure Functions e Banco de Dados"* — da trilha **Microsoft Certification Challenge #2 (AZ-204)**. GILSON INACIO DA SILVA
 
 Uma API **serverless** feita com **Azure Functions (.NET 8, modelo isolated worker)** que gerencia um catálogo de filmes, salvando imagens no **Azure Blob Storage** e os dados no **Azure Cosmos DB**.
 
