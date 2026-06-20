@@ -1,0 +1,29 @@
+# Pastas de build do .NET
+bin/
+obj/
+out/
+
+# Saidas de publish das Azure Functions
+publish/
+*.zip
+
+# Arquivo com segredos (NUNCA suba este arquivo!)
+local.settings.json
+
+# Azure Functions
+.azurefunctions/
+azurite/
+__azurite_db*__.json
+__blobstorage__/
+__queuestorage__/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Temporarios
+*.tmp
+*.log

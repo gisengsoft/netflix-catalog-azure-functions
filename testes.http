@@ -1,0 +1,41 @@
+### Arquivo de testes dos endpoints
+### Use com a extensao "REST Client" (VS Code) ou o Visual Studio.
+### Rodando localmente, a base e http://localhost:7071
+### Substitua {{baseUrl}} pela URL da sua Function App no Azure quando publicar.
+
+@baseUrl = http://localhost:7071
+
+### 1) Salvar um filme no Cosmos DB
+POST {{baseUrl}}/api/filmes
+Content-Type: application/json
+
+{
+  "titulo": "Matrix",
+  "ano": 1999,
+  "categoria": "Acao",
+  "sinopse": "Um hacker descobre a verdade sobre a realidade."
+}
+
+### 2) Salvar outro filme
+POST {{baseUrl}}/api/filmes
+Content-Type: application/json
+
+{
+  "titulo": "A Origem",
+  "ano": 2010,
+  "categoria": "Ficcao",
+  "sinopse": "Ladroes invadem sonhos para roubar segredos."
+}
+
+### 3) Listar todos os filmes
+GET {{baseUrl}}/api/filmes
+
+### 4) Filtrar filmes por categoria
+GET {{baseUrl}}/api/filmes/categoria/Acao
+
+### 5) Upload de imagem (capa do filme) para o Blob Storage
+### O corpo deve conter os bytes da imagem. Aqui um exemplo enviando um arquivo local:
+POST {{baseUrl}}/api/filmes/imagem/matrix.jpg
+Content-Type: image/jpeg
+
+< ./matrix.jpg
